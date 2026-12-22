@@ -58,7 +58,7 @@ A hybrid **democracy** where NASA oversees critical decisions, and elected repre
 ---
 
 ## 🚀 **Conclusion**  
-*Gaia's Hope* is a bold vision for humanity’s expansion into space—leveraging **innovation**, **sustainability**, and **design excellence** to create a thriving society on Titan.
+*Gaia's Hope* is a bold vision for humanity’s expansion into space, leveraging **innovation**, **sustainability**, and **design excellence** to create a thriving society on Titan.
 
 ---
 
